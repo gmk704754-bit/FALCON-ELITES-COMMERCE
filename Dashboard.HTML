@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <meta charset="utf-8">
+     <meta name="description"content="affordable, user friendly and trusted">
+        <title>pure CSS Hamburger Menu</title>
+
+        <style>
+            body{
+
+            margin: 0;
+            font-family:Arial sans-serif;
+            background: #001f3f;/*navy background*/
+            color: white;
+        }
+        /*hide the checkbox*/
+        #menu-toggle{
+            display: none;
+        }
+        /*Hamburger icon*/
+        .hamburger {
+            width: 30px;
+            height: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            cursor: pointer;
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1001;
+        }
+        .hamburger span {
+            display: block;
+            height: 4px;
+            background: white;
+            border-radius: 2px;
+        }
+        /*Sidebar*/
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: -250px;/*hidden by default*/
+            width: 250px;
+            height: 100%;
+            background: #021a3d;
+            padding-top: 60px;
+            transition: 0.3s;
+            z-index: 1000;
+        }
+        .sidebar a{
+            display: block;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-size: 18px;
+            color: white;
+        }
+        .sidebar a:hover{
+            background: #004080;
+        }
+        /*When checkboxis checked-show menu*/
+        #menu-toggle:checked~ .sidebar{
+            left: 0;
+        }
+        </style>
+    </head>
+    <body>
+        <div>
+                <hi>HEY KELVIN "WELCOME"</hi>
+                <h2>ACCOUNT  ACTIVE</h2>
+                <h3>UPLINE ADMIM</h3>
+        </div>
+
+        <!--hidden checkbox-->
+        <input type="checkbox" id="menu-toggle">
+
+        <!--Humburger icon-->
+        <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+        </label>
+        <!--Sidebar-->
+        <div class="sidebar">
+            <a href="#">Dashboard</a>
+            <a href="#">Membership</a>
+            <a href="#">Deposit</a>
+            <a href="#">My Transaction</a>
+            <a href="#">My Profile</a>
+            <a href="#">Setting</a>
+        </div>
+        
+    </body>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <div id="branding">
+            <hi><span class="highlight">FALCON ELITE</span></hi>
+        </div>
+        <nav>
+            <ul>
+            <li><a href="data entry.html">DATA ENRTY</a></li>
+            <li><a href="academic writing.html">ACADEMIC WRITING</a></li>
+            <li><a href="transcription writing.html">TRANSCRIPTION WRITING</a></li>
+            </ul>
+        </nav>
+
+
+        </header>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-widthc
+             initia initial-scale=1.0">
+             <title>Dashboard Boxes</title>
+             <style>
+                body {
+                    font-family: Arial,sans-serif;
+                    background: #f4f4f4;
+                    margin: 0;
+                    padding: 20px;
+                }
+                .container {
+                    display: grid;
+                    grid-template-columns: auto-fit,minmax(1fr);
+                    gap:20px;
+                }
+                .box {
+                    background: #fff;
+                    padding: 20px;
+                    border-radius: 12px;
+                    box-shadow: 0 2px 6px rgba(red, green, blue, alpha);
+                }
+                .title{
+                    font-size: 16px;
+                    font-weight: bold;
+                    margin-bottom: 5px;
+
+                }
+                .amount {
+                    font-size: 20px;
+                    font-weight: bold;
+                    margin-bottom: 15px;
+                    color: #333;
+                }
+                .action {
+                    display: block;
+                    padding: 10px;
+                    border-radius: 8px;
+                    text-align: center;
+                    font-weight: bold;
+                    text-decoration: none;
+                    transition: 0.3s;
+                }
+                .deposite { background: #001f3f;color: white;}
+                .deposite:hover { background: #001f3f;}
+
+                .invest { background: #001f3f;color: white;}
+                .invest:hover {background: #001f3f;}
+
+                .withdraw { background: #004080;color: white;}
+                .invest:hover {background: #004080;}
+
+                .transfer { background: #4caf50;color: white;}
+                .transfer:hover {background: #4caf50;}
+                
+            </style>
+        </head>
+        <body>
+        <div class="container">
+             <div class="box">
+             <div class="title">Total Invest</div>
+             <div class="amount">Sh0.00</div>
+             <a href="deposit.html" class="action deposit">Deposit</a>
+            </div>
+            <div class="box">
+             <div class="title">Total Invest</div>
+             <div class="amount">Sh0.00</div>
+             <a href="invest.html" class="action invest">View Invest</a>
+            </div>
+            <div class="box">
+                <div class="title">Total Withdraw</div>
+                <div class="amount">Sh0.00</div>
+                <a href="withdraw.html" class="action withdraw">Withdraw</a>
+            </div>
+            <div class="box">
+                <div class="title">transfer</div>
+                <div class="transfer.html" class="action transfer">Transfer</div>
+            </div>
+        </div>
+
+        </body>
+        <table>
+            <tr>
+                <th>levels</th>
+                <th>Active</th>
+                <th>Inactive</th>
+                </tr>
+                <tr>
+                    <td>Level 1</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Level 2</td>
+                    <td></td>
+                    <td></td>
+                    </tr>
+                <tr>
+                    
+
+                    </tr>
+
+                </table>
+    </body>
+</html>
+</div>
+</head>
+<body><p></p>
